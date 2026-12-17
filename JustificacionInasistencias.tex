@@ -1,0 +1,170 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Beamer Presentation
+% LaTeX Template
+% Version 1.0 (10/11/12)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND THEMES
+%----------------------------------------------------------------------------------------
+
+%\documentclass{beamer}
+\documentclass[aspectratio=169]{beamer}
+
+\usepackage[utf8x]{inputenc}
+\usepackage{url}
+\usepackage{eqnarray}
+\usepackage{graphicx}
+%\usepackage[spanish]{babel}
+\usepackage{mathtools}
+\usepackage{color}
+\DeclarePairedDelimiter{\ceil}{\lceil}{\rceil}
+
+\mode<presentation> {
+
+% The Beamer class comes with a number of default slide themes
+% which change the colors and layouts of slides. Below this is a list
+% of all the themes, uncomment each in turn to see what they look like.
+
+%\usetheme{default}
+%\usetheme{AnnArbor}
+%\usetheme{Antibes}
+%\usetheme{Bergen}
+%\usetheme{Berkeley}
+%\usetheme{Berlin}
+%\usetheme{Boadilla}
+%\usetheme{CambridgeUS}
+%\usetheme{Copenhagen}
+%\usetheme{Darmstadt}
+%\usetheme{Dresden}
+%\usetheme{Frankfurt}
+%\usetheme{Goettingen}
+%\usetheme{Hannover}
+%\usetheme{Ilmenau}
+%\usetheme{JuanLesPins}
+%\usetheme{Luebeck}
+%\usetheme{Madrid}
+%\usetheme{Malmoe}
+%\usetheme{Marburg}
+%\usetheme{Montpellier}
+%\usetheme{PaloAlto}
+%\usetheme{Pittsburgh}
+%\usetheme{Rochester}
+%\usetheme{Singapore}
+%\usetheme{Szeged}
+\usetheme{Warsaw}
+\usecolortheme[rgb={0.5,0.0,0.0}]{structure}
+
+% As well as themes, the Beamer class has a number of color themes
+% for any slide theme. Uncomment each of these in turn to see how it
+% changes the colors of your current slide theme.
+
+%\usecolortheme{albatross}
+%\usecolortheme{beaver}
+%\usecolortheme{beetle}
+%\usecolortheme{crane}
+%\usecolortheme{dolphin}
+%\usecolortheme{dove}
+%\usecolortheme{fly}
+%\usecolortheme{lily}
+%\usecolortheme{orchid}
+%\usecolortheme{rose}
+%\usecolortheme{seagull}
+%\usecolortheme{seahorse}
+%\usecolortheme{whale}
+%\usecolortheme{wolverine}
+
+%\setbeamertemplate{footline} % To remove the footer line in all slides uncomment this line
+%\setbeamertemplate{footline}[page number] % To replace the footer line in all slides with a simple slide count uncomment this line
+
+%\setbeamertemplate{navigation symbols}{} % To remove the navigation symbols from the bottom of all slides uncomment this line
+}
+%\newcommand{\abrcuatrimetre}{sep_dic_2020}
+\usepackage{graphicx} % Allows including images
+\usepackage{booktabs} % Allows the use of \toprule, \midrule and \bottomrule in tables
+
+%\addtobeamertemplate{navigation symbols}{}{%
+%    \usebeamerfont{footline}%
+ %   \usebeamercolor[fg]{footline}%
+  %  \hspace{1em}%
+   % \insertframenumber/\inserttotalframenumber
+%}
+
+\setbeamercolor{footline}{fg=blue}
+\setbeamerfont{footline}{series=\bfseries}
+
+
+%----------------------------------------------------------------------------------------
+%	TITLE PAGE
+%----------------------------------------------------------------------------------------
+\newcommand{\nombreMateria}{Desarrollo de Aplicaciones Móviles}
+\newcommand{\programaAcademico}{Ingeniería en Tecnologías de la Información}
+\newcommand{\cuatrimestre}{Septiembre -- Diciembre 2025}
+\newcommand{\clavegrupo}{iti-99999}
+\newcommand{\package}{upv\_dap}
+\newcommand{\cuatriaberpackage}{sep\_dic\_25}
+\newcommand{\abreviaturaNombreMateria}{DAM}
+\newcommand{\claveClassroom}{jw6viu3r}
+\newcommand{\claveMeet}{https://meet.google.com/ybd-zghv-tnr}
+\title{\nombreMateria} % The short title appears at the bottom of every slide, the full title is only on the title page
+
+\author{Dr. Marco Aurelio Nuño Maganda} % Your name
+\institute[UPV] % Your institution as it will appear on the bottom of every slide, may be shorthand to save space
+{
+Universidad Politecnica de Victoria \\ % Your institution for the title page
+\programaAcademico \\ % Your institution for the title page
+\cuatrimestre  \\ % Your institution for the title page
+\medskip
+\textit{mnunom@upv.edu.mx} % Your email address
+}
+\date{\today} % Date, can be changed to a custom date
+
+\addtobeamertemplate{navigation symbols}{}{%
+    \usebeamerfont{footline}%
+    \usebeamercolor[fg]{footline}%
+    \hspace{1em}%
+    %\insertframenumber/\inserttotalframenumber
+    \insertframenumber
+}
+\usepackage{setspace}
+
+\usepackage[spanish]{babel}
+
+\begin{document}
+
+
+\begin{frame}
+\frametitle{Justificación de Inasistencias}
+\tiny
+Es necesario cumplir con los siguientes pasos:
+\begin{itemize}
+\item Agendar una asesoría de la clase mediante el SIITA. En el tema de la asesoria debe poner ``Justificación de Inasistencia del dia XX/YY/ZZZZ''. Deben \textbf{agendar} una \textbf{asesoría} por cada fecha de INASISTENCIA (5 faltas, 5 asesorías). 
+\item Donde ZZZZ es el año, YY es el mes y XX es el día (a dos digitos XX y YY, a cuatro digitos ZZZZ).
+\item Además, deberán subir la evidencia que respalde su INASISTENCIA al classroom (de GOOGLE). Este apartado esta abierto desde inicio del cuatrimestre, por lo que pueden hacer entregas múltiples. Para hacer esto, deben cargar un archivo PDF (por cada inasistencia) con el siguiente nombre (cambiar APAT por su apellido paterno, AMAT por sus apellidos maternos y NOMBRES por sus nombres, separando espacios por \_):
+
+
+APAT\_AMAT\_NOMBRES\_ZZZZ\_YY\_XX.pdf
+
+
+\item  Si faltaron una semana, deben cargar el mismo archivo pero para cada día que no asistieron.
+
+\item  Hacer esto a más tardar 5 dias posteriores a su inasistencia.
+
+\item  Preferentemente justificar faltas por motivos médicos. El romper con su EX y caer en un profundo estado de depresión no es justificable (aun aportando evidencias de las cartas / whatsapps / correos, etc). 
+
+
+\item  NO MANDAR CORREO ELECTRONICO (no se responderá ni se leerá).
+
+\end{itemize}
+\end{frame}
+\end{document}
+
+
+

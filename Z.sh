@@ -26,6 +26,12 @@ NombreMateria=PresentacionDAM_2025
 NombreMateria=PresentacionDAM_2026
 NombreMateria=PresentacionSI_2026
 NombreMateria=PresentacionPM_2026
+NombreMateria=PresentacionDAM_2027-I
+
+#NombreMateria=JustificacionInasistencias
+
+#NombreMateria=PresentacionPI-II_2026
+NombreMateria=PresentacionDAM_2026-II
 
 pdflatex $NombreMateria.tex
 rm *.aux *.log *.nav *.out *.snm *.toc
@@ -33,6 +39,10 @@ rm *.aux *.log *.nav *.out *.snm *.toc
 
 open $NombreMateria.pdf
 
+
+open $NombreMateria.pdf
+
+#exit
 
 current=$(date '+%s')
 # Agrega un archivo
@@ -60,9 +70,6 @@ git commit -m "Version${current}"
 # Hace el Push
 git push -u origin main
 
-open $NombreMateria.pdf
-
-exit
 
 
 
