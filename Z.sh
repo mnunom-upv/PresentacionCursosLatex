@@ -31,7 +31,8 @@ NombreMateria=PresentacionDAM_2027-I
 #NombreMateria=JustificacionInasistencias
 
 #NombreMateria=PresentacionPI-II_2026
-NombreMateria=PresentacionDAM_2027-I
+#NombreMateria=PresentacionDAM_2027-I
+NombreMateria=PresentacionPMA_2027-I
 
 pdflatex $NombreMateria.tex
 rm *.aux *.log *.nav *.out *.snm *.toc
